@@ -1,1 +1,1 @@
-College Website - Updated by Teammate on GitHub
+College Website - Remote Update V2
